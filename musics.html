@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favourite Musics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Ink Free, sans-serif;
+            background-color: #FFE5F2;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #E512A1;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #D43F77;
+            text-align: center;
+            padding: 15px;
+        }
+
+         nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+        /* Main Content */
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #3949AB;
+        }
+
+        p {
+            font-size: 22px;
+            line-height: 1.6;
+        }
+
+        /* Music Cards */
+        .music-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 50px;
+        }
+
+        .music {
+            background-color: white;
+            width: 350px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .music img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .music h3 {
+            color: #3949AB;
+        }
+
+        .music p {
+            font-size: 19px;
+        }
+
+        /* Music Player */
+        audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        /* Music Links */
+        .music-links {
+            background-color: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .music-links a {
+            color: #3949AB;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .music-links a:hover {
+            color: #7986CB;
+            text-decoration: underline;
+        }
+	 /* Video */
+        .video-section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        video {
+            width: 70%;
+            max-width: 800px;
+            border: 5px solid #3949AB;
+            border-radius: 10px;
+        }
+
+
+        /* Footer */
+        footer {
+            background-color: #D43F77;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 700px) {
+            nav a {
+                display: block;
+            }
+
+            .music {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>MY FAVOURITE MUSICS</h1>
+        <p>Music Makes Life More Beautiful</p>
+    </header>
+
+
+    <!-- Navigation Menu -->
+    <nav>
+	<a href="aboutme.html">About Me</a>
+        <a href="family.html">Family</a>
+        <a href="friends.html">Friends</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="education.html">Education</a>
+        <a href="anime.html">Favourite Anime</a>
+        <a href="musics.html">Favourite Musics</a>
+	<a href="index.html">Home</a>
+    </nav>
+
+    <!-- Introduction -->
+    <div class="container">
+        <h2>About My Music Interests</h2>
+
+        <p>
+            Music is an important part of my daily life.
+            I enjoy listening to different types of music
+            because it helps me relax, improve my mood
+            and express my emotions.
+        </p>
+
+        <p>
+            My favourite music genres include pop, rock,
+            Japanese music and instrumental music.
+            I also enjoy discovering songs from different
+            countries and cultures.
+        </p>
+    </div>
+
+    <!-- Favourite Songs -->
+    <div class="container">
+        <h2>My Favourite Songs</h2>
+
+        <div class="music-list">
+
+             <div class="music">
+ 		<img src="images/yoasobi.jpg" width="300" height="300">
+
+                <h3>Love Letter</h3>
+                <p>Artist: YOASOBI</p>
+                <p>Genre: J-Pop</p>
+
+                <audio controls>
+                    <source src="audio/loveletter.mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+
+                           </div>
+
+            <div class="music">
+                 <img src="images/alanwalker.jpg" width="300" height="300">
+
+                <h3>Faded</h3>
+                <p>Artist: Alan Walker ft. Iselin Solheim</p>
+                <p>Genre: Electro house</p>
+
+                <audio controls>
+                    <source src="audio/faded.mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Favourite Music Links -->
+    <div class="container">
+        <h2>Listen to My Favourite Music on YouTube</h2>
+
+        <div class="music-links">
+
+            <p>
+                <a href="https://youtu.be/eZuDklxsaRg?si=Ek8AiTwAvK8klsVE"
+                   target="_blank">
+                   Ado - Unravel
+                </a>
+            </p>
+
+            <p>
+                <a href="https://youtu.be/mnta9Pp2LqA?si=SGjI2MrGMXZQffaW"
+                   target="_blank">
+                  YOASOBI - Love Letter
+                </a>
+            </p>
+
+            <p>
+                <a href="https://youtu.be/60ItHLz5WEA?si=byqffbXthOYNHcR4"
+                   target="_blank">
+                   Alan Walker ft. Iselin Solheim - Faded
+                </a>
+            </p>
+
+            <p>
+                <a href="https://youtu.be/SX_ViT4Ra7k?si=MZldQX_JNCw36Ihn"
+                   target="_blank">
+                   Kenshi Yonezu - Lemon
+                </a>
+            </p>
+
+        </div>
+    </div>
+	<!-- Video Section -->
+    <div class="video-section">
+        <h2>Ado - Unravel (Live Performance 2023)</h2>
+	
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/khplMpm4ctc?si=hDtSwSa_S3mkUbVN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

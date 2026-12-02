@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Website</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #36A3BA;
+            color: #8035B0;
+        }
+
+        /* WEBSITE BANNER */
+
+        .banner {
+            width: 100%;
+            height: 300px;
+
+            background-image: url("images/websitebanner.png");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+               /* WELCOME CONTENT */
+
+        .content {
+            position: relative;
+            z-index: 2;
+
+            max-width: 850px;
+            padding: 20px;
+            color: white;
+        }
+
+        .content h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 100px;
+            color: #63228F;
+            margin-bottom: 15px;
+        }
+
+        .content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        .content p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        /* EXPLORE MORE BUTTON */
+
+        .explore-btn {
+            display: inline-block;
+
+            background-color: #FFD700;
+            color: #222;
+
+            padding: 15px 40px;
+
+            border-radius: 30px;
+            text-decoration: none;
+
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+
+            transition: 0.3s;
+        }
+
+        .explore-btn:hover {
+            background-color: white;
+            color: #222;
+            transform: scale(1.08);
+        }
+
+        
+        /* FOOTER */
+
+        footer {
+            background-color: #252542;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media screen and (max-width: 768px) {
+
+            .banner {
+                height: 140px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 11px;
+            }
+
+            .hero {
+                height: 500px;
+            }
+
+            .content h1 {
+                font-size: 40px;
+            }
+
+            .content h2 {
+                font-size: 25px;
+            }
+
+            .content p {
+                font-size: 13px;
+            }
+
+            .prev {
+                left: 8px;
+            }
+
+            .next {
+                right: 8px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- WEBSITE BANNER -->
+
+    <header class="banner">
+    </header>
+
+
+        <!-- WELCOME TEXT -->
+
+        <div class="content">
+
+            <h1>Welcome!</h1>
+
+            <h2>Welcome to My Personal Website</h2>
+
+            <p>
+
+                Hello and welcome to my personal website!
+
+                This website is a collection of my personal
+                information, family, friends, education,
+                hobbies, favourite anime, favourite music
+                and memorable moments.
+
+                Feel free to explore and discover more about me!
+
+            </p>
+
+
+            <!-- EXPLORE MORE BUTTON -->
+
+            <a href="aboutme.html" class="explore-btn">
+
+                Explore More →
+
+            </a>
+
+        </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 My Personal Website | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

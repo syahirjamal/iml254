@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Hobbies</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Verdana, sans-serif;
+            background-color: #E8EAF6;
+            color: #333;
+        }
+	/* Website Banner */
+	.website-banner {
+  	  width: 100%;
+  	  height: 300px;
+   	  object-fit: cover;
+   	  display: block;
+	}
+
+        /* Header */
+        header {
+            background-color: #3949AB;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #283593;
+            text-align: center;
+            padding: 15px;
+        }
+
+         nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+        /* Main Content */
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #3949AB;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Hobbies Section */
+        .hobbies-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .hobby {
+            background-color: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .hobby img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .hobby h3 {
+            color: #3949AB;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #283593;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 700px) {
+            nav a {
+                display: block;
+            }
+
+            .hobby {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MY HOBBIES</h1>
+        <p>Let's know more about my hobbies</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+	<a href="aboutme.html">About Me</a>
+        <a href="family.html">Family</a>
+        <a href="friends.html">Friends</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="education.html">Education</a>
+        <a href="anime.html">Favourite Anime</a>
+        <a href="musics.html">Favourite Musics</a>
+	<a href="index.html">Home</a>
+    </nav>
+
+    <!-- Introduction -->
+    <div class="container">
+        <h2>About My Hobbies</h2>
+
+        <p>
+            Everyone has their own hobbies and interests.
+            Hobbies are activities that make our free time
+            enjoyable and meaningful.
+        </p>
+
+        <p>
+            I enjoy doing different activities because they
+            help me develop new skills, gain knowledge,
+            reduce stress and improve myself.
+        </p>
+    </div>
+
+    <!-- My Hobbies -->
+    <div class="container">
+        <h2>My Favourite Hobbies</h2>
+
+        <div class="hobbies-list">
+
+            <div class="hobby">
+                <img src="images/book.jpg" alt="Reading Books">
+                <h3>Reading</h3>
+                <p>
+                    I enjoy reading books to gain knowledge,
+                    discover new ideas and improve my
+                    understanding of different subjects.
+                </p>
+            </div>
+
+            <div class="hobby">
+                <img src="images/anikoto.jpg" alt="Watching Anime">
+                <h3>Watching Anime</h3>
+                <p>
+                    I love watching anime because of its
+                    interesting stories, characters,
+                    creativity and animation.
+                </p>
+            </div>
+
+            <div class="hobby">
+                <img src="images/myado.png" alt="Listening to Music">
+                <h3>Listening to Music</h3>
+                <p>
+                    Listening to music makes me feel
+                    relaxed and improves my mood.
+                    I enjoy discovering different genres.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+      <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

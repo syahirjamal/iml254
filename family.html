@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Family</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Century Gothic, sans-serif;
+            background-color: #E8FFF9;
+            color: #333;
+        }
+	/* Website Banner */
+	.website-banner {
+  	  width: 100%;
+  	  height: 300px;
+   	  object-fit: cover;
+   	  display: block;
+	}
+
+        /* Header */
+        header {
+            background-color: #3949AB;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #38898A;
+            text-align: center;
+            padding: 15px;
+        }
+
+         nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+        /* Main Content */
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #3949AB;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            text-align: center;
+            color: #9932CC;
+            margin-top: 35px;
+        }
+
+        .family-table {
+            width: 100%;
+            max-width: 1100px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .family-table th {
+            background-color: #BA68C8;
+            color: white;
+            padding: 15px;
+        }
+
+        .family-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .family-table tr:nth-child(even) {
+            background-color: #FCE4EC;
+        }
+
+        .family-table img {
+            width: 120px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #DDA0DD;
+        }
+
+        .family-table tr:hover {
+            background-color: #F3D5F5;
+        }
+	/* FAMILY MEMORIES SECTION */
+
+.family-memories {
+    background-color: #e5fff8;
+    padding: 15px 30px 35px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.family-memories h2 {
+    color: #a020d0;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* PHOTO GALLERY */
+
+.family-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* INDIVIDUAL PHOTOS */
+
+.family-photo {
+    width: 313px;
+    height: 225px;
+    overflow: hidden;
+    border-radius: 13px;
+
+    opacity: 0;
+    animation: slideIn 1.2s ease forwards;
+}
+
+/* STAGGERED ANIMATION */
+
+.photo1 {
+    animation-delay: 0.2s;
+}
+
+.photo2 {
+    animation-delay: 0.7s;
+}
+
+.photo3 {
+    animation-delay: 1.2s;
+}
+
+/* IMAGE SETTINGS */
+
+.family-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+/* HOVER EFFECT */
+
+.family-photo:hover img {
+    transform: scale(1.12);
+}
+
+/* SLIDE ANIMATION */
+
+@keyframes slideIn {
+
+    from {
+        opacity: 0;
+        transform: translateX(-150px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .family-gallery {
+        flex-direction: column;
+    }
+
+    .family-photo {
+        width: 90%;
+        max-width: 400px;
+    }
+
+}
+        /* Family Gallery */
+        .gallery {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #38898A;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 700px) {
+            nav a {
+                display: block;
+            }
+
+            .member {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MY FAMILY</h1>
+        <p>Let's know more about my family</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+	<a href="aboutme.html">About Me</a>
+        <a href="family.html">Family</a>
+        <a href="friends.html">Friends</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="education.html">Education</a>
+        <a href="anime.html">Favourite Anime</a>
+        <a href="musics.html">Favourite Musics</a>
+	<a href="index.html">Home</a>
+    </nav>
+
+    <!-- Introduction -->
+    <div class="container">
+        <h2>About My Family</h2>
+
+        <p>
+            Family is one of the most important parts of my life.
+            They always support, encourage and motivate me.
+            My family gives me love, happiness and strength
+            throughout my life.
+        </p>
+
+        <p>
+            I am grateful to have a wonderful family.
+            We enjoy spending time together and creating
+            beautiful memories.
+        </p>
+    </div>
+
+    <!-- Family Members -->
+   <h2>My Parents</h2>
+
+<div class="table-container">
+<table class="family-table">
+    <tr>
+        <th>No.</th>
+        <th>Picture</th>
+        <th>Name</th>
+        <th>Relationship</th>
+        <th>Occupation</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td><img src="images/aboh.jpg" alt="Father"></td>
+        <td>Jamal bin Aziz</td>
+        <td>Father</td>
+        <td>Retired policeman</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td><img src="images/mok.jpg" alt="Mother"></td>
+        <td>Zaini binti Abd. Aziz</td>
+        <td>Mother</td>
+        <td>Housewife (deceased in 2022)</td>
+    </tr>
+</table>
+</div>
+
+<h2>My 7 Siblings</h2>
+
+<div class="table-container">
+<table class="family-table">
+    <tr>
+        <th>No.</th>
+        <th>Picture</th>
+        <th>Name</th>
+        <th>Relationship</th>
+        <th>Age</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td><img src="images/kaknor.jpg" alt="Sibling 1"></td>
+        <td>Nur Afifah bin Jamal</td>
+        <td>Sister</td>
+        <td>38</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td><img src="images/kakida.jpg" alt="Sibling 2"></td>
+        <td>Nur Afida binti Jamal</td>
+        <td>Sister</td>
+        <td>36</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td><img src="images/abgchik.jpg" alt="Sibling 3"></td>
+        <td>Abdul Syamim bin Jamal</td>
+        <td>Brother</td>
+        <td>34</td>
+    </tr>
+
+    <tr>
+        <td>4</td>
+        <td><img src="images/syahir2020.jpg" alt="Sibling 4"></td>
+        <td>Abdul Syahir bin Jamal</td>
+        <td>Myself</td>
+        <td>30</td>
+    </tr>
+
+    <tr>
+        <td>5</td>
+        <td><img src="images/ami.jpg" alt="Sibling 5"></td>
+        <td>Abdul Syahmi bin Jamal</td>
+        <td>Younger brother</td>
+        <td>26</td>
+    </tr>
+
+    <tr>
+        <td>6</td>
+        <td><img src="images/aril.jpg" alt="Sibling 6"></td>
+        <td>Abdul Syahril bin Jamal</td>
+        <td>Younger brother</td>
+        <td>23</td>
+    </tr>
+
+    <tr>
+        <td>7</td>
+        <td><img src="images/epi.jpg" alt="Sibling 7"></td>
+        <td>Abdul Syafi bin Jamal</td>
+        <td>Younger brother</td>
+        <td>19</td>
+    </tr>
+
+</table>
+</div>
+    <section class="family-memories">
+
+    <h2>My Family Memories</h2>
+
+    <div class="family-gallery">
+
+        <div class="family-photo photo1">
+            <img src="images/raya.jpg" alt="Family Photo 1">
+        </div>
+
+        <div class="family-photo photo2">
+            <img src="images/kahwin.jpg" alt="Family Photo 2">
+        </div>
+
+        <div class="family-photo photo3">
+            <img src="images/family.jpg" alt="Family Photo 3">
+        </div>
+
+    </div>
+
+</section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

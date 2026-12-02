@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Comic Sans MS, sans-serif;
+            background-color: #FFF5F9;
+            color: #333;
+        }
+	
+        /* Header */
+        header {
+            background-color: #1C1F73;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 35px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #843B9C;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+        /* Main Content */
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container h2 {
+            color: #3949AB;
+            font-size: 28px;
+        }
+
+        .container p {
+            font-size: 19px;
+            line-height: 1.6;
+        }
+	 
+	.table-title {
+            background: #9672B7;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            border-radius: 10px 10px 0 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        td {
+            padding: 10px 20px;
+            border-bottom: 1px solid #EDE5F5;
+            font-size: 22px;
+        }
+
+        td:first-child {
+            width: 25%;
+            font-weight: bold;
+            color: #76509A;
+            background: #F5EFFB;
+        }
+
+        td:last-child {
+            background: #FCFAFE;
+            color: #51465C;
+        }
+
+        tr:hover td {
+            background: #EEE4F8;
+        }
+
+        /* Video */
+        .video-section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        video {
+            width: 30%;
+            max-width: 800px;
+            border: 5px solid #3949AB;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #843B9C;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Responsive Menu */
+        @media screen and (max-width: 700px) {
+            nav a {
+                display: block;
+            }
+
+            video {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABOUT ME</h1>
+        <p>Let's know more about myself</p>
+    </header>
+
+    <!-- Seven Navigation Menus -->
+    <nav>
+	<a href="aboutme.html">About Me</a>
+        <a href="family.html">Family</a>
+        <a href="friends.html">Friends</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="education.html">Education</a>
+        <a href="anime.html">Favourite Anime</a>
+        <a href="musics.html">Favourite Musics</a>
+	<a href="index.html">Home</a>
+    </nav>
+
+    <!-- Welcome Section -->
+    <div class="container">
+        <h2>I am Abdul Syahir bin Jamal</h2>
+
+        <p>
+            I am student of Diploma in Library Informatic. Welcome to my personal website.
+        </p>
+
+        <p>
+            Feel free to explore the seven menus above
+            to discover more about me. Enjoy browsing!
+        </p>
+
+	<img src="images/syahir.jpg" width="300" height="300">
+	<img src="images/yuumei.jpg" width="250" height="300">
+
+    </div>
+	
+<!-- Personal Information Section -->
+    <div class="container">
+
+    <h1>MY PERSONAL INFORMATION</h1>
+    <p class="subtitle">A Little Introduction About Myself</p>
+
+   	 <div class="table-title">
+        PERSONAL DETAILS
+    </div>
+
+    <table>
+
+        <tr>
+            <td>Full Name</td>
+            <td>Abdul Syahir bin Jamal</td>
+        </tr>
+
+        <tr>
+            <td>Nickname</td>
+            <td>Syahir, Hir, Yuumei</td>
+        </tr>
+
+        <tr>
+            <td>Date of Birth</td>
+            <td>3/1/1996</td>
+        </tr>
+
+        <tr>
+            <td>Age</td>
+            <td>30 years old</td>
+        </tr>
+
+        <tr>
+            <td>Gender</td>
+            <td>Male</td>
+        </tr>
+
+        <tr>
+            <td>Nationality</td>
+            <td>Malaysian</td>
+        </tr>
+
+        <tr>
+            <td>Hometown</td>
+            <td>Ketengah Jaya, Dungun, Terengganu</td>
+        </tr>
+
+        <tr>
+            <td>Education</td>
+            <td>UiTM Sungai Petani, Kedah</td>
+        </tr>
+
+        <tr>
+            <td>Course</td>
+            <td>Diploma in Library Informatics (CDIM144)</td>
+        </tr>
+
+        <tr>
+            <td>Hobbies</td>
+            <td>Reading, learning languages, watching anime</td>
+        </tr>
+
+        <tr>
+            <td>Favourite Colour</td>
+            <td>Purple, navy blue, green, turqouise</td>
+        </tr>
+
+        <tr>
+            <td>Favourite Quote</td>
+            <td>"Just look forward and forget your past"</td>
+        </tr>
+
+    </table>
+    <!-- Video Section -->
+    <div class="video-section">
+        <h2>Welcoming Video</h2>
+
+        <video controls>
+            <source src="video/welcome.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

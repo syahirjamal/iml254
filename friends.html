@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Friends</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Cambria, sans-serif;
+            background-color: #F5F5FF;
+            color: #333;
+        }
+	/* Header */
+        header {
+            background-color: #3949AB;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #5A1A96;
+            text-align: center;
+            padding: 15px;
+        }
+
+         nav a {
+    	color: white;
+    	text-decoration: none;
+
+    	margin: 0 12px;
+
+    	font-family: 'Montserrat', sans-serif;
+    	font-size: 14px;
+    	font-weight: 700;
+
+    	letter-spacing: 1.5px;
+   	 text-transform: uppercase;
+
+   	 transition: 0.3s;
+	}
+
+	nav a:hover {
+    	color: #FFD700;
+	}
+        /* Main Content */
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #3949AB;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        /* Friends Profiles */
+        .friends-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .friend {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .friend img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .friend h3 {
+            color: #3949AB;
+        }
+
+        /* Friendship Gallery */
+        .gallery {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #5A1A96;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 700px) {
+            nav a {
+                display: block;
+            }
+
+            .friend {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+   <header>
+        <h1>MY FRIENDS</h1>
+        <p>Friends are people who makes me happy</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+	<a href="aboutme.html">About Me</a>
+        <a href="family.html">Family</a>
+        <a href="friends.html">Friends</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="education.html">Education</a>
+        <a href="anime.html">Favourite Anime</a>
+        <a href="musics.html">Favourite Musics</a>
+        <a href="gallery.html">Gallery</a>
+	<a href="index.html">Home</a>
+    </nav>
+
+    <!-- Introduction -->
+    <div class="container">
+        <h2>About My Friends</h2>
+
+        <p>
+            Friends are an important part of my life.
+            They make my life more enjoyable and meaningful.
+            We share happiness, experiences and unforgettable
+            memories together.
+        </p>
+
+        <p>
+            I appreciate my friends because they always
+            encourage, support and help me whenever I need them.
+            True friendship is something very special.
+        </p>
+    </div>
+
+    <!-- Friends Profiles -->
+    <div class="container">
+        <h2>My Best Friends</h2>
+
+        <div class="friends-list">
+
+            <div class="friend">
+                <img src="images/azriq.jpg" alt="Friend 1">
+                <h3>Azriq Luqman (Kedah)</h3>
+                <p>My good friend who always shares his interest especially music.</p>
+            </div>
+
+            <div class="friend">
+                <img src="images/meow.jpg" alt="Friend 2">
+                <h3>Damia Nur Syafiah (Kedah)</h3>
+                <p>My junior who loves cat so much.</p>
+            </div>
+
+            <div class="friend">
+                <img src="images/fird.jpg" alt="Friend 3">
+                <h3>Firdaus Abdul Wahab (Kuala Lumpur)</h3>
+                <p>A wonderful friend who loves Kamen Rider and Ultraman.</p>
+            </div>
+
+            <div class="friend">
+                <img src="images/pingping.jpg" alt="Friend 4">
+                <h3>Lee Ping Ping (Kuala Lumpur)</h3>
+                <p>Online friend who always concern about me.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Friendship Memories -->
+    <div class="gallery">
+        <h2>Friendship Memories</h2>
+
+        <img src="images/cinema.jpg" alt="Friendship Memory 1">
+        <img src="images/hangout.jpg" alt="Friendship Memory 2">
+        <img src="images/khai.jpg" alt="Friendship Memory 3">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
